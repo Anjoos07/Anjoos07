@@ -6,8 +6,6 @@ I'm a Computer Science Engineering student passionate about building technology 
 
 I enjoy exploring new technologies, developing software, experimenting with AI-powered automation, and turning ideas into practical solutions.
 
-I'm particularly interested in the intersection of **Artificial Intelligence, Software Engineering, Business, and Automation**.
-
 ---
 
 ## 🚀 About Me
