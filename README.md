@@ -53,19 +53,13 @@ I'm particularly interested in the intersection of **Artificial Intelligence, So
 
 ## 🚀 Featured Projects
 
-### 📊 Trading Intelligence Fleet (TIF)
-An intelligent trading research and analysis ecosystem designed around specialized agents for market research, strategy analysis, opportunity discovery, and portfolio monitoring.
-
 ### 🤖 Worklinn
 An AI automation initiative focused on helping small and medium-sized businesses streamline operations through intelligent workflows and automation solutions.
-
-### 📈 Market Lab
-A market analysis and research toolkit focused on Indian financial markets, technical analysis, stock screening, and swing trading research.
 
 ### ⚙️ AI & Workflow Automation
 A collection of automation experiments and projects using tools such as n8n, APIs, LLMs, and integrations to simplify repetitive tasks and build intelligent workflows.
 
-### 🎮 Team Game Development
+### 🎮 Game Development
 Collaborative game development project involving programming, team coordination, and implementation of interactive gameplay features.
 
 ---
